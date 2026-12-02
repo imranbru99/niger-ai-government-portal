@@ -1,0 +1,516 @@
+{
+  "name": "Niger",
+  "slug": "niger",
+  "iso2": "NE",
+  "accent": "#E05206",
+  "capital": "Niamey",
+  "officialName": "Republic of the Niger",
+  "tagline": "Niamey desks for the transition government and the regions",
+  "population": "About 26 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "French",
+    "Hausa"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Names Tiani as transitional president and Ali Lamine Zeine as prime minister",
+    "Uses the Niamey ministries for health, education, interior and mines",
+    "Routes by region, department and commune, including Agadez"
+  ],
+  "priorityServices": [
+    "sante",
+    "education",
+    "finances",
+    "interieur",
+    "agriculture",
+    "hydraulique"
+  ],
+  "nationalFocus": "Commune counters under the transition government, for health, school, tax and land-water papers.",
+  "geo": {
+    "levels": [
+      "Region",
+      "Department",
+      "Commune"
+    ],
+    "regions": [
+      {
+        "name": "Niamey",
+        "districts": [
+          {
+            "name": "Niamey",
+            "areas": [
+              "Commune I",
+              "Commune II"
+            ]
+          },
+          {
+            "name": "Kollo",
+            "areas": [
+              "Kollo",
+              "Liboré"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tillabéri",
+        "districts": [
+          {
+            "name": "Tillabéri",
+            "areas": [
+              "Tillabéri",
+              "Sakoira"
+            ]
+          },
+          {
+            "name": "Say",
+            "areas": [
+              "Say",
+              "Tamou"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zinder",
+        "districts": [
+          {
+            "name": "Mirriah",
+            "areas": [
+              "Mirriah",
+              "Zermou"
+            ]
+          },
+          {
+            "name": "Zinder",
+            "areas": [
+              "Zinder I",
+              "Zinder IV"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Agadez",
+        "districts": [
+          {
+            "name": "Tchirozérine",
+            "areas": [
+              "Tchirozérine",
+              "Agadez"
+            ]
+          },
+          {
+            "name": "Arlit",
+            "areas": [
+              "Arlit",
+              "Gougaram"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Transitional republic led by the National Council for the Safeguard of the Homeland, with a president of the transition and a prime minister who directs the government.",
+  "executive": "Abdourahamane Tiani was sworn in as transitional president on 26 March 2025. Ali Lamine Zeine is Prime Minister. Checked 2 December 2026.",
+  "repoDescription": "Niger citizen desk for the transition government in Niamey, including the public-health ministry, national education, and the Ministry of the Interior.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cabinet_of_Niger",
+    "https://www.gouv.ne/"
+  ],
+  "ministries": [
+    {
+      "slug": "sante",
+      "name": "Ministère de la Santé Publique, de la Population et des Affaires Sociales",
+      "icon": "HeartPulse",
+      "description": "The public-health ministry runs district health centres, the population register link for care, and social-affairs referrals that start in a clinic.",
+      "services": [
+        {
+          "name": "District health-centre card",
+          "description": "Open a health card at the district health centre for your commune."
+        },
+        {
+          "name": "Maternity-record request",
+          "description": "Ask the maternity at the district centre for the record of a birth or a pregnancy follow-up."
+        },
+        {
+          "name": "Social-affairs referral from a clinic",
+          "description": "Ask the clinic to refer a household to the social-affairs side of the ministry."
+        }
+      ],
+      "commonIssues": [
+        "Card still filed in another department",
+        "Record name does not match the civil extract",
+        "Referral has no centre stamp"
+      ],
+      "documentTips": [
+        "Bring a birth extract or national identity paper.",
+        "The extract and the clinic card must be shown together."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Open a district health card",
+          "steps": [
+            {
+              "title": "Name the commune",
+              "body": "Niamey Commune I and Kollo are different centres."
+            },
+            {
+              "title": "Bring both papers",
+              "body": "The centre will not rewrite a name from memory."
+            },
+            {
+              "title": "Keep the stamped slip",
+              "body": "A later commune visit asks for that slip."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministère de l'Éducation Nationale",
+      "icon": "GraduationCap",
+      "description": "The national-education ministry runs public schools, examinations and the regional education directorates.",
+      "services": [
+        {
+          "name": "Public-school place",
+          "description": "Ask the regional directorate for a place in a public school."
+        },
+        {
+          "name": "Exam-registration check",
+          "description": "Check that a candidate is on the list for the national exam."
+        },
+        {
+          "name": "School-leaving attestation",
+          "description": "Request the attestation a graduate needs for work or a training college."
+        }
+      ],
+      "commonIssues": [
+        "School says the commune is outside its sector",
+        "Candidate missing because the school sent the wrong commune",
+        "Attestation spelling differs from the birth extract"
+      ],
+      "documentTips": [
+        "The birth extract and the parent's identity paper are required.",
+        "Quote the school and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask for a public-school place",
+          "steps": [
+            {
+              "title": "Start with the inspectorate",
+              "body": "A head teacher cannot confirm a place the inspectorate has not opened."
+            },
+            {
+              "title": "Quote the school code",
+              "body": "A family name alone will not find the candidate in a large region."
+            },
+            {
+              "title": "Match the extract",
+              "body": "Employers compare the two spellings."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finances",
+      "name": "Ministère des Finances",
+      "icon": "Banknote",
+      "description": "The finance ministry covers the treasury and the tax offices that register businesses and issue clearances.",
+      "services": [
+        {
+          "name": "Tax-identification request",
+          "description": "Request the tax identifier a trader needs before invoicing."
+        },
+        {
+          "name": "Customs-clearance question",
+          "description": "Ask which office handles a small import at the finance and customs side."
+        },
+        {
+          "name": "Treasury-receipt copy",
+          "description": "Ask the treasury for a copy of a receipt already paid."
+        }
+      ],
+      "commonIssues": [
+        "Identifier refused because the commune of the shop is missing",
+        "Declaration missing the invoice",
+        "Receipt copy requested without the original date"
+      ],
+      "documentTips": [
+        "Bring the identity paper and the shop's commune.",
+        "Keep the invoice and the transport paper together."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a tax identifier",
+          "steps": [
+            {
+              "title": "Name the shop commune",
+              "body": "A home commune and a shop commune are not the same if they differ."
+            },
+            {
+              "title": "Attach the invoice",
+              "body": "A verbal description of the goods is not a declaration."
+            },
+            {
+              "title": "Give the month",
+              "body": "The treasury will not search an entire year on a first name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interieur",
+      "name": "Ministère de l'Intérieur",
+      "icon": "Shield",
+      "description": "The interior ministry covers territorial administration, the communes, and public-security papers such as residence and lost-document extracts.",
+      "services": [
+        {
+          "name": "Residence certificate",
+          "description": "Ask the commune for a residence certificate the interior administration recognises."
+        },
+        {
+          "name": "National-identity file",
+          "description": "Ask about a national identity application lodged in the department."
+        },
+        {
+          "name": "Lost-document extract",
+          "description": "Request the police extract needed before a document is replaced."
+        }
+      ],
+      "commonIssues": [
+        "Certificate rejected by another ministry as too old",
+        "File missing the birth extract",
+        "Extract has no report number"
+      ],
+      "documentTips": [
+        "The certificate should state the commune and the date.",
+        "The birth extract has to be attached before the file moves."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a residence certificate",
+          "steps": [
+            {
+              "title": "Use the commune of the house",
+              "body": "A certificate from a relative's commune is not accepted."
+            },
+            {
+              "title": "Attach the extract",
+              "body": "Interior will not open identity from a school card alone."
+            },
+            {
+              "title": "Keep the report number",
+              "body": "Education and finance desks both ask for it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministère de l'Agriculture et de l'Élevage",
+      "icon": "Wheat",
+      "description": "The agriculture and livestock ministry registers producers and livestock movement in the departments.",
+      "services": [
+        {
+          "name": "Producer listing",
+          "description": "List a holding with the departmental agriculture office."
+        },
+        {
+          "name": "Livestock-movement authority",
+          "description": "Obtain authority to move animals between departments."
+        },
+        {
+          "name": "Input-support check",
+          "description": "Ask whether a listed producer is on the current input-support roll."
+        }
+      ],
+      "commonIssues": [
+        "Holding described only by a market name",
+        "Authority refused without a vaccination note",
+        "Name missing after a commune move"
+      ],
+      "documentTips": [
+        "Name the commune and the crop or herd.",
+        "Bring the last veterinary note from the commune."
+      ],
+      "guidedFlows": [
+        {
+          "title": "List a farm holding",
+          "steps": [
+            {
+              "title": "Name the commune",
+              "body": "Market-day location is not the holding."
+            },
+            {
+              "title": "Carry the note",
+              "body": "Checkpoints ask for the paper, not a promise to vaccinate later."
+            },
+            {
+              "title": "Quote the number",
+              "body": "A new roll is not opened under a different spelling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hydraulique",
+      "name": "Ministère de l'Hydraulique",
+      "icon": "Zap",
+      "description": "The hydraulics ministry covers rural water points, sanitation and the environment duties joined to water supply.",
+      "services": [
+        {
+          "name": "Water-point registration",
+          "description": "Register a village water point so it is on the departmental maintenance list."
+        },
+        {
+          "name": "Sanitation complaint",
+          "description": "Report a public sanitation failure in a commune."
+        },
+        {
+          "name": "Borehole-status enquiry",
+          "description": "Ask whether a borehole project for a commune is on the ministry's list."
+        }
+      ],
+      "commonIssues": [
+        "Point registered to a committee that no longer meets",
+        "Complaint has no location description",
+        "Project known locally by a different name"
+      ],
+      "documentTips": [
+        "Name the commune and the current committee.",
+        "Describe the quarter and the nearest public building."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register a village water point",
+          "steps": [
+            {
+              "title": "Name the committee",
+              "body": "Repairs follow the registered names."
+            },
+            {
+              "title": "Describe the quarter",
+              "body": "A region name is too broad for a crew."
+            },
+            {
+              "title": "Give the commune",
+              "body": "The ministry files projects by commune, not by a donor nickname."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mines",
+      "name": "Ministère des Mines",
+      "icon": "Mountain",
+      "description": "The mines ministry handles quarry and small-mine authorisations and the registers of operators.",
+      "services": [
+        {
+          "name": "Quarry-authorisation question",
+          "description": "Ask whether a quarry site has an authorisation."
+        },
+        {
+          "name": "Operator-register extract",
+          "description": "Request an extract showing an operator is on the register."
+        },
+        {
+          "name": "Artisanal-site declaration",
+          "description": "Declare an artisanal site the rules require to be notified."
+        }
+      ],
+      "commonIssues": [
+        "Site described only as 'on the road to'",
+        "Extract requested without the operator's identifier",
+        "Declaration missing the commune map reference"
+      ],
+      "documentTips": [
+        "Give the commune and the operator's name.",
+        "Quote the authorisation number if you have it."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask about a quarry authorisation",
+          "steps": [
+            {
+              "title": "Name the operator",
+              "body": "An unauthorised site should not be treated as approved."
+            },
+            {
+              "title": "Quote the number",
+              "body": "A trading name can match more than one operator."
+            },
+            {
+              "title": "Name the village",
+              "body": "The department cannot locate a site from a nickname."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transports",
+      "name": "Ministère des Transports",
+      "icon": "Bus",
+      "description": "The transport ministry licenses public-transport operators and commercial vehicles on interurban routes.",
+      "services": [
+        {
+          "name": "Interurban-operator licence",
+          "description": "Apply for a licence to carry passengers between named towns."
+        },
+        {
+          "name": "Commercial-vehicle inspection",
+          "description": "Book the inspection the ministry requires for a commercial vehicle."
+        },
+        {
+          "name": "Route-change request",
+          "description": "Ask to change the towns a licensed route serves."
+        }
+      ],
+      "commonIssues": [
+        "Route still in a previous owner's name",
+        "Inspection booked at a private garage",
+        "Change requested without the current licence number"
+      ],
+      "documentTips": [
+        "The application needs the identity paper and the vehicle list.",
+        "Use the official station the department names."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for an interurban operator licence",
+          "steps": [
+            {
+              "title": "Name both towns",
+              "body": "A licence that only says the region is returned."
+            },
+            {
+              "title": "Use the official station",
+              "body": "A private stamp is not the inspection."
+            },
+            {
+              "title": "Quote the licence",
+              "body": "A new route is not guessed from a phone call."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
